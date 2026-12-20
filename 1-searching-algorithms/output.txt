@@ -1,0 +1,1 @@
+Longest silent period length = 3 (from index 1 to 3)

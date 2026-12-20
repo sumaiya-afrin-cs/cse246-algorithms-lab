@@ -1,0 +1,4 @@
+Item 1: 10 taken (full)
+Item 2: 20 taken (full)
+Item 3: 20 taken (2/3)
+Maximum Value: 240
